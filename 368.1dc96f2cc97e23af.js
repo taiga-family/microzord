@@ -1,7 +1,7 @@
 "use strict";
-(self["webpackChunkdemo"] = self["webpackChunkdemo"] || []).push([[254],{
+(self["webpackChunkdemo"] = self["webpackChunkdemo"] || []).push([[368],{
 
-/***/ 254:
+/***/ 6368:
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 // ESM COMPAT FLAG
@@ -22,38 +22,8 @@ var core_mjs_ = __webpack_require__(1316);
 var taiga_ui_core_components_link = __webpack_require__(4724);
 // EXTERNAL MODULE: ./node_modules/@taiga-ui/addon-doc/fesm2022/taiga-ui-addon-doc-components.mjs + 101 modules
 var taiga_ui_addon_doc_components = __webpack_require__(3358);
-// EXTERNAL MODULE: ./node_modules/@taiga-ui/core/fesm2022/taiga-ui-core-components-notification.mjs + 1 modules
-var taiga_ui_core_components_notification = __webpack_require__(5331);
-;// ./apps/demo/src/app/shared/host-child-warning/host-child-warning.component.ts
-
-
-let HostChildWarningComponent = /*#__PURE__*/(() => {
-  var _HostChildWarningComponent;
-  class HostChildWarningComponent {}
-  _HostChildWarningComponent = HostChildWarningComponent;
-  _HostChildWarningComponent.ɵfac = function HostChildWarningComponent_Factory(__ngFactoryType__) {
-    return new (__ngFactoryType__ || _HostChildWarningComponent)();
-  };
-  _HostChildWarningComponent.ɵcmp = /*@__PURE__*/core_mjs_["ɵɵdefineComponent"]({
-    type: _HostChildWarningComponent,
-    selectors: [["host-child-warning"]],
-    standalone: false,
-    decls: 2,
-    vars: 0,
-    consts: [["size", "m", "tuiNotification", ""]],
-    template: function HostChildWarningComponent_Template(rf, ctx) {
-      if (rf & 1) {
-        core_mjs_["ɵɵelementStart"](0, "div", 0);
-        core_mjs_["ɵɵtext"](1, " The application can be a host and a child at the same time\n");
-        core_mjs_["ɵɵelementEnd"]();
-      }
-    },
-    dependencies: [taiga_ui_core_components_notification/* TuiNotificationDirective */.xb],
-    styles: ["[_nghost-%COMP%] {\n  display: block;\n}"],
-    changeDetection: 0
-  });
-  return HostChildWarningComponent;
-})();
+// EXTERNAL MODULE: ./apps/demo/src/app/shared/host-child-warning/host-child-warning.component.ts
+var host_child_warning_component = __webpack_require__(5245);
 ;// ./apps/demo/src/app/modules/angular-installation/angular-installation.component.ts
 
 
@@ -118,7 +88,7 @@ let AngularInstallationComponent = /*#__PURE__*/(() => {
         core_mjs_["ɵɵelementEnd"]()()();
       }
     },
-    dependencies: [taiga_ui_core_components_link/* TuiLink */.Jc, taiga_ui_addon_doc_components/* TuiDocPage */.e3, HostChildWarningComponent, router_mjs_.RouterLink],
+    dependencies: [taiga_ui_core_components_link/* TuiLink */.Jc, taiga_ui_addon_doc_components/* TuiDocPage */.e3, host_child_warning_component/* HostChildWarningComponent */.y, router_mjs_.RouterLink],
     encapsulation: 2,
     changeDetection: 0
   });

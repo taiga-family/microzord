@@ -24822,12 +24822,12 @@ let TuiButton = /*#__PURE__*/(() => {
 /***/ ((__unused_webpack_module, __unused_webpack___webpack_exports__, __webpack_require__) => {
 
 
+// EXTERNAL MODULE: consume shared module (default) @angular/core@=19.2.9 (strict) (singleton) (fallback: ./node_modules/@angular/core/fesm2022/core.mjs)
+var core_mjs_ = __webpack_require__(1316);
 // EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/esm/defineProperty.js + 3 modules
 var defineProperty = __webpack_require__(9842);
 // EXTERNAL MODULE: consume shared module (default) @angular/common@=19.2.9 (strict) (singleton) (fallback: ./node_modules/@angular/common/fesm2022/common.mjs)
 var common_mjs_ = __webpack_require__(8254);
-// EXTERNAL MODULE: consume shared module (default) @angular/core@=19.2.9 (strict) (singleton) (fallback: ./node_modules/@angular/core/fesm2022/core.mjs)
-var core_mjs_ = __webpack_require__(1316);
 // EXTERNAL MODULE: ./node_modules/@angular/platform-browser/fesm2022/dom_renderer-DGKzginR.mjs
 var dom_renderer_DGKzginR = __webpack_require__(3142);
 ;// ./node_modules/@angular/platform-browser/fesm2022/browser-X3l5Bmdq.mjs
@@ -31535,7 +31535,7 @@ const pages = [{
 }, {
   section: 'Angular',
   title: 'Angular — Child',
-  keywords: 'angular, spa, child',
+  keywords: 'angular, spa, child, standalone, zoneless',
   route: 'angular-child'
 }, {
   section: 'React',
@@ -31545,7 +31545,7 @@ const pages = [{
 }, {
   section: 'React',
   title: 'React — Child',
-  keywords: 'react, spa, child',
+  keywords: 'react, spa, child, remote, module federation',
   route: 'react-child'
 }];
 // EXTERNAL MODULE: ./node_modules/@taiga-ui/core/fesm2022/taiga-ui-core-components-notification.mjs + 1 modules
@@ -31851,7 +31851,7 @@ let GettingStartedComponent = /*#__PURE__*/(() => {
     standalone: false,
     decls: 57,
     vars: 0,
-    consts: [["header", "Getting started"], [1, "about"], ["tuiCardLarge", "", 1, "about__benefit"], [1, "tui-island__title"], [1, "tui-island__paragraph"], ["size", "m", "tuiNotification", "", 1, "tui-space_top-4"], ["routerLink", "/application", "tuiLink", ""], ["routerLink", "/todo", "tuiLink", ""], ["routerLink", "/angular-installation", "tuiLink", ""]],
+    consts: [["header", "Getting started"], [1, "about"], ["tuiCardLarge", "", 1, "about__benefit"], [1, "tui-island__title"], [1, "tui-island__paragraph"], ["size", "m", "tuiNotification", "", 1, "tui-space_top-4"], ["routerLink", "/application", "tuiLink", ""], ["routerLink", "/native-installation", "tuiLink", ""], ["routerLink", "/react-installation", "tuiLink", ""], ["routerLink", "/angular-installation", "tuiLink", ""]],
     template: function GettingStartedComponent_Template(rf, ctx) {
       if (rf & 1) {
         core_mjs_["ɵɵelementStart"](0, "tui-doc-page", 0)(1, "p")(2, "strong");
@@ -31911,10 +31911,10 @@ let GettingStartedComponent = /*#__PURE__*/(() => {
         core_mjs_["ɵɵelementStart"](47, "ul")(48, "li")(49, "a", 7);
         core_mjs_["ɵɵtext"](50, " Native JS installation ");
         core_mjs_["ɵɵelementEnd"]()();
-        core_mjs_["ɵɵelementStart"](51, "li")(52, "a", 7);
+        core_mjs_["ɵɵelementStart"](51, "li")(52, "a", 8);
         core_mjs_["ɵɵtext"](53, " React installation ");
         core_mjs_["ɵɵelementEnd"]()();
-        core_mjs_["ɵɵelementStart"](54, "li")(55, "a", 8);
+        core_mjs_["ɵɵelementStart"](54, "li")(55, "a", 9);
         core_mjs_["ɵɵtext"](56, " Angular installation ");
         core_mjs_["ɵɵelementEnd"]()()()()();
       }
@@ -31947,7 +31947,7 @@ const ROUTES = [{
   }
 }, {
   path: 'react-installation',
-  loadChildren: () => __webpack_require__.e(/* import() */ 117).then(__webpack_require__.bind(__webpack_require__, 3117)).then(m => m.ReactInstallationModule),
+  loadChildren: () => Promise.all(/* import() */[__webpack_require__.e(76), __webpack_require__.e(117)]).then(__webpack_require__.bind(__webpack_require__, 3117)).then(m => m.ReactInstallationModule),
   data: {
     title: 'React Installation'
   }
@@ -31959,7 +31959,7 @@ const ROUTES = [{
   }
 }, {
   path: 'angular-installation',
-  loadChildren: () => __webpack_require__.e(/* import() */ 254).then(__webpack_require__.bind(__webpack_require__, 254)).then(m => m.AngularInstallationModule),
+  loadChildren: () => Promise.all(/* import() */[__webpack_require__.e(76), __webpack_require__.e(368)]).then(__webpack_require__.bind(__webpack_require__, 6368)).then(m => m.AngularInstallationModule),
   data: {
     title: 'Angular Installation'
   }
