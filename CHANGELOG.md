@@ -1,3 +1,17 @@
+### [2.6.0](https://github.com/taiga-family/microzord/compare/v2.5.0...v2.6.0) (2026-12-02)
+
+### 🚀 Features
+
+- **angular**: support standalone-bootstrapped child apps (#851)
+  [(cc635e3)](https://github.com/taiga-family/microzord/commit/cc635e3084dbd62889737b5c72d70b359531fbe5)
+
+### 🐞 Bug Fixes
+
+- **angular**: create module entry points inside the Angular zone (#849)
+  [(b8128f8)](https://github.com/taiga-family/microzord/commit/b8128f8ddfb337f979b4e82f5d5a1b4803f643d7)
+- **release**: bump @taiga-ui release tooling to 0.300.0 (#845)
+  [(8e2d961)](https://github.com/taiga-family/microzord/commit/8e2d96116b37d41671ca963fffb5cfa6e8d396e6)
+
 # Changelog
 
 All notable changes to this project will be documented in this file. See
